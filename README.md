@@ -1,5 +1,7 @@
 # TV Event Schedule
 
+![The TV view: Juggling Workshop is on now, with the next events and countdowns below](screenshot.png)
+
 A looping event schedule for a TV. It shows what's on now and what's coming up, with live countdowns, using the device's own clock. Plain HTML, CSS and JavaScript: nothing to install or build, and it works offline.
 
 The schedule included here is made up. Replace it with your own.
